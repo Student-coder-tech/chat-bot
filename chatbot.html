@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="chatbot.css">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Jarvis — a friendly chatbot</title>
+</head>
+<body>
+
+<div class="app">
+  <header>
+  <div class="avatar"><img src="avatar.png" alt="avatar" /></div>
+  <div class="header-text">
+    <h1>Jarvis</h1>
+    <p><span class="dot"></span>online, ready to chat</p>
+  </div>
+</header>
+
+  <div class="chat-window" id="chatWindow"></div>
+
+  <form id="chatForm">
+    <input type="text" id="userInput" placeholder="Say something..." autocomplete="off" />
+    <button type="submit" aria-label="Send">➤</button>
+  </form>
+</div>
+
+<script src="chatbot.js"></script>
+
+</body>
+</html>
